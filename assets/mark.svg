@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 120" role="img" aria-labelledby="t d">
+<title id="t">Graceful Shutdown Lab</title><desc id="d">Abstract project mark with an inventory grid and signal line.</desc>
+<rect x="1" y="1" width="238" height="118" rx="18" fill="#111827" stroke="#334155" stroke-width="2"/>
+<rect x="28" y="28" width="58" height="18" rx="5" fill="#F59E0B"/><rect x="28" y="54" width="58" height="18" rx="5" fill="#64748B"/><rect x="28" y="80" width="58" height="12" rx="5" fill="#475569"/>
+<path d="M111 73l20-20 18 12 23-29 27 16" fill="none" stroke="#F8FAFC" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="199" cy="52" r="7" fill="#F59E0B"/>
+</svg>
